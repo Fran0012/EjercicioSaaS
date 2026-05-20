@@ -9,10 +9,6 @@ namespace Practicas
         public int cantidad { get; set; }
         public double monto { get; set; }
 
-        // Método para calcular el monto total de la transacción
-        public double montoTotal()
-        {
-            return cantidad * monto;
-        }
+        public double montoTotal { get; set;}        
     }
 }

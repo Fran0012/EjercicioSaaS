@@ -41,15 +41,18 @@ static Reporte GenerarReporte(List<Transaccion> transacciones, List<string> codi
     // Asigno los valores a las propiedades del objeto TransaccionReporte
     reportemensual.A.cantidad = count50;
     reportemensual.A.monto = 50;
+    reportemensual.A.montoTotal = count50 * reportemensual.A.monto;
 
     reportemensual.B = new TransaccionReporte();
 
     reportemensual.B.cantidad = count25;
     reportemensual.B.monto = 25;
+    reportemensual.B.montoTotal = count25 * reportemensual.B.monto;
 
     reportemensual.C = new TransaccionReporte();
     reportemensual.C.cantidad = count0;
     reportemensual.C.monto = 0;
+    reportemensual.C.montoTotal = count0 * reportemensual.C.monto;
 
     return reportemensual;
 }
